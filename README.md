@@ -34,4 +34,4 @@ I design and build scalable data pipelines, model data for analytics, and suppor
 
 ## Contact
 - LinkedIn: [linkedin.com/in/sunday-oyebiyi](https://www.linkedin.com/in/sunday-oyebiyi/)
-- Location: Roselle, New Jersey
+- Location: New Jersey, United States
