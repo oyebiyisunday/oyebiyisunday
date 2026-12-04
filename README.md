@@ -48,5 +48,6 @@ Enterprise Information Systems, Enterprise Data Management, Digital Transformati
 
 ## Connect
 
+- Location: Roselle, New Jersey, United States
 - [LinkedIn](https://www.linkedin.com/in/sunday-oyebiyi)
 - [ORCID](https://orcid.org/0009-0000-1747-4710)
