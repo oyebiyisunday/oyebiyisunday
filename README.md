@@ -12,12 +12,12 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - Contributed to a 15% reduction in recurring planning exceptions through SQL- and Power BI-driven analysis.
 - Built Snowflake and Azure Databricks data solutions, including analytics over 2 million customers and 10.7 million orders.
 - Improved RAG answer accuracy from 91% to 99% through iterative evaluation and refinement.
-- Founded CoreStack Technologies and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
+- Designed and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
 
 ## Featured Projects
 
 - **[Snowflake Retail Analytics & Cortex AI Insights Platform](https://github.com/oyebiyisunday/snowflake-coco-retail-analytics)**: 10.7M orders and 2M customers modeled with Snowflake Dynamic Tables and dbt, Streamlit dashboards, a Cortex AI agent with MCP, and regional row access policies.
-- **CoreTrace (CoreStack Technologies, founder)**: food supply-chain traceability and anti-counterfeit platform covering lot tracking, case and pallet aggregation, recall, and signed QR verification for shoppers.
+- **CoreTrace (CoreStack Technologies)**: food supply-chain traceability and anti-counterfeit platform covering lot tracking, case and pallet aggregation, recall, and signed QR verification for shoppers.
 - **Supply Chain & Manufacturing RAG on Azure Databricks**: incremental PostgreSQL and document ingestion into Delta tables, Vector Search with filtered SQL retrieval, and cited answers through a FastAPI service.
 - **Ọlọ́jà Store Agent**: store and inventory application (FastAPI, Next.js, PostgreSQL) with an AI agent that answers from stored records.
 - **EMMA Robotic Data Model**: logical and physical data model for robotic site operations, with ERD, UML, data dictionary, and PostgreSQL DDL.
