@@ -10,21 +10,26 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 
 - Manage 8,000+ SAP material master records across multiple manufacturing plants.
 - Contributed to a 15% reduction in recurring planning exceptions through SQL- and Power BI-driven analysis.
-- Built Snowflake solutions supporting 1.98 million customer records.
+- Built Snowflake and Azure Databricks data solutions, including analytics over 2 million customers and 10.7 million orders.
 - Improved RAG answer accuracy from 91% to 99% through iterative evaluation and refinement.
-- Designed and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
+- Founded CoreStack Technologies and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
 
 ## Featured Projects
 
-- **[Snowflake Retail Analytics & Cortex AI Insights Platform](https://github.com/oyebiyisunday/snowflake-coco-retail-analytics)** — dbt and Snowflake Dynamic Tables pipelines, Streamlit dashboards, and a Cortex AI agent (Cortex Analyst, Cortex Search, MCP) with role-based access controls.
-- **CoreTrace** — food supply-chain traceability and product authentication: batch serialization, case/pallet aggregation, recall management, and RSA-signed QR verification through REST APIs.
+- **[Snowflake Retail Analytics & Cortex AI Insights Platform](https://github.com/oyebiyisunday/snowflake-coco-retail-analytics)**: 10.7M orders and 2M customers modeled with Snowflake Dynamic Tables and dbt, Streamlit dashboards, a Cortex AI agent with MCP, and regional row access policies.
+- **CoreTrace (CoreStack Technologies, founder)**: food supply-chain traceability and anti-counterfeit platform covering lot tracking, case and pallet aggregation, recall, and signed QR verification for shoppers.
+- **Supply Chain & Manufacturing RAG on Azure Databricks**: incremental PostgreSQL and document ingestion into Delta tables, Vector Search with filtered SQL retrieval, and cited answers through a FastAPI service.
+- **Ọlọ́jà Store Agent**: store and inventory application (FastAPI, Next.js, PostgreSQL) with an AI agent that answers from stored records.
+- **EMMA Robotic Data Model**: logical and physical data model for robotic site operations, with ERD, UML, data dictionary, and PostgreSQL DDL.
+
+*Some repositories are private; walkthroughs are available on request.*
 
 ## Technical Skills
 
 - **Enterprise Systems:** SAP MM, PP, SD · Master Data Management · ERP, MES & WMS Integration · EDI
-- **Data:** SQL · PostgreSQL · Snowflake · dbt · Data Modeling · Data Quality & Lineage · Data & AI Governance
+- **Data:** SQL · PostgreSQL · Snowflake · Azure Databricks · dbt · Data Modeling · Data Quality & Lineage · Data & AI Governance
 - **Analytics & AI:** Power BI · Tableau · Predictive Analytics · Machine Learning · LLMs · RAG · Vector Search
-- **Software Development:** Python · TypeScript · FastAPI · C# · ASP.NET Core · React.js · REST APIs · CI/CD
+- **Software Development:** Python · TypeScript · FastAPI · C# / .NET · React · Next.js · REST APIs · Docker · CI/CD
 
 ## Professional and Technical Interests
 
