@@ -11,10 +11,18 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - Manage 8,000+ SAP material master records across multiple manufacturing plants.
 - Contributed to a 15% reduction in recurring planning exceptions through SQL- and Power BI-driven analysis.
 - Built data and AI solutions on Snowflake and Azure Databricks, including an end-to-end Snowflake analytics and AI agent build over 10.7 million synthetic orders.
+- Improved RAG answer accuracy from 91% to 99% through iterative evaluation and refinement.
+- Designed and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
 
-## Featured Project
+## Featured Projects
 
 - **[Snowflake End-to-End AI Analytics](https://github.com/oyebiyisunday/snowflake-coco-retail-analytics)**: built on Snowflake's hands-on lab with synthetic retail data (10.7M orders): Dynamic Tables and dbt, Streamlit dashboards, a Cortex AI agent with MCP evaluated on a 7-question test set, and regional row access policies. Extended with a runbook for real data and a hardened data-profiling skill.
+- **CoreTrace (CoreStack Technologies)**: food supply-chain traceability and anti-counterfeit platform covering lot tracking, case and pallet aggregation, recall, and signed QR verification for shoppers.
+- **Supply Chain & Manufacturing RAG on Azure Databricks**: incremental PostgreSQL and document ingestion into Delta tables, Vector Search with filtered SQL retrieval, and cited answers through a FastAPI service.
+- **Ọlọ́jà Store Agent**: store and inventory application (FastAPI, Next.js, PostgreSQL) with an AI agent that answers from stored records.
+- **EMMA Robotic Data Model**: logical and physical data model for robotic site operations, with ERD, UML, data dictionary, and PostgreSQL DDL.
+
+*Some repositories are private; walkthroughs are available on request.*
 
 ## Technical Skills
 
