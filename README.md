@@ -1,4 +1,4 @@
-# Sunday Michael Oyebiyi, M.S.
+# Sunday Michael Oyebiyi
 
 ### Enterprise Information Systems | SAP MM & Master Data Management | Data & AI Governance | ERP & Manufacturing Systems | Supply Chain Analytics
 
