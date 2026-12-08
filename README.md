@@ -27,7 +27,7 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 ## Technical Skills
 
 - **Enterprise Systems:** SAP MM, PP, SD · Master Data Management · ERP, MES & WMS Integration · EDI
-- **Data:** SQL · PostgreSQL · Snowflake · Azure Databricks · dbt · Data Modeling · Data Quality & Lineage · Data & AI Governance
+- **Data:** SQL · PostgreSQL · Snowflake · Azure Databricks · Apache Spark (PySpark) · dbt · Data Modeling · Data Quality & Lineage · Data & AI Governance
 - **Analytics & AI:** Power BI · Tableau · Predictive Analytics · Machine Learning · LLMs · RAG · Vector Search
 - **Software Development:** Python · TypeScript · FastAPI · C# / .NET · React · Next.js · REST APIs · Docker · CI/CD
 
