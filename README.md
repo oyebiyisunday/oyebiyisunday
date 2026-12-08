@@ -11,7 +11,7 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - Manage 8,000+ SAP material master records across multiple manufacturing plants.
 - Contributed to a 15% reduction in recurring planning exceptions through SQL- and Power BI-driven analysis.
 - Built data and AI solutions on Snowflake and Azure Databricks, including an end-to-end Snowflake analytics and AI agent build over 10.7 million synthetic orders.
-- Improved RAG answer accuracy from 91% to 99% in client engagements through iterative evaluation and refinement.
+- Raised answer accuracy of client RAG (retrieval-augmented generation) systems from 91% to 99% through repeated evaluation rounds, refining the pipeline after each round.
 - Designed and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
 
 ## Featured Projects
