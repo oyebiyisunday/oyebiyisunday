@@ -13,6 +13,7 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - Built data and AI solutions on Snowflake and Azure Databricks, including an end-to-end Snowflake analytics and AI agent build over 10.7 million synthetic orders.
 - Raised answer accuracy of client RAG (retrieval-augmented generation) systems from 91% to 99% through repeated evaluation rounds, refining the pipeline after each round.
 - Designed and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
+- Earlier, 4+ years in IT audit and compliance at First Bank of Nigeria: technology audits, KYC verification, AML transaction monitoring, and compliance reporting.
 
 ## Featured Projects
 
@@ -30,11 +31,13 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - **Enterprise Systems:** SAP MM, PP, SD · Master Data Management · ERP, MES & WMS Integration · EDI
 - **Data:** SQL · PostgreSQL · Snowflake · Azure Databricks · Apache Spark (PySpark) · dbt · Data Modeling · Data Quality & Lineage · Data & AI Governance
 - **Analytics & AI:** Power BI · Tableau · Predictive Analytics · Machine Learning · LLMs · RAG · Vector Search
+- **Risk, Security & Compliance:** IT Audit · KYC & AML · Data Privacy (GDPR, CCPA/CPRA) · Access Controls · NIST AI RMF · Incident & Change Management
+- **Business Analysis & IT Support:** Requirements & User Stories · UAT & Test Cases · Jira · Scrum & Kanban · Help Desk · Office 365 · Linux & Networking
 - **Software Development:** Python · TypeScript · C++17 · Qt · C# / .NET · React · Svelte · Vue · Next.js · FastAPI · REST APIs · gRPC · Docker · CI/CD
 
 ## Professional and Technical Interests
 
-Enterprise Information Systems, Enterprise Data Management, Digital Transformation, Manufacturing and Quality Systems, Supply Chain Analytics, Food Safety and Traceability, Network Modelling, Predictive Analytics, Artificial Intelligence, and Decision Support.
+Enterprise Information Systems, Enterprise Data Management, Digital Transformation, Manufacturing and Quality Systems, Supply Chain Analytics, Food Safety and Traceability, Risk and Compliance, Information Security, Network Modelling, Predictive Analytics, Artificial Intelligence, and Decision Support.
 
 ## Education
 
