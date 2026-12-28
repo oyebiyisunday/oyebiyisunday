@@ -1,10 +1,10 @@
 # Sunday Michael Oyebiyi
 
-### Software & Systems Engineering | Enterprise Information Systems | SAP & ERP Integration | Data & AI Governance | Supply Chain Analytics
+### Data & Systems Analyst | Software & Systems Engineering | SAP & ERP Integration | Data & AI Governance | Supply Chain Analytics | Information Systems Research
 
 Enterprise Information Systems professional connecting SAP, ERP, and manufacturing systems to turn enterprise data into trusted, decision-ready intelligence.
 
-I manage SAP material master data for manufacturing plants, integrate ERP, MES, and WMS systems for food supply-chain traceability, and build data pipelines, analytics, and AI solutions with SQL, Python, Snowflake, dbt, and Power BI. At CoreStack Technologies I also build full-stack applications with TypeScript, React, Svelte, C++17, Qt, and gRPC. Data quality, lineage, access controls, and responsible AI are built into every solution.
+I manage SAP material master data for manufacturing plants, integrate ERP, MES, and WMS systems for food supply-chain traceability, and build data pipelines, analytics, and AI solutions with SQL, Python, Snowflake, dbt, and Power BI. As a Data and Systems Analyst at CoreStack Technologies, I also build full-stack applications with TypeScript, React, Svelte, C++17, Qt, and gRPC. Data quality, lineage, access controls, and responsible AI are built into every solution.
 
 ## Professional Highlights
 
@@ -13,7 +13,7 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - Built data and AI solutions on Snowflake and Azure Databricks, including an end-to-end Snowflake analytics and AI agent build over 10.7 million synthetic orders.
 - Raised answer accuracy of client RAG (retrieval-augmented generation) systems from 91% to 99% through repeated evaluation rounds, refining the pipeline after each round.
 - Designed and built CoreTrace, a food traceability platform linking product identities, lot records, tracking events, and consumer verification.
-- Earlier, 4+ years in IT audit and compliance at First Bank of Nigeria: technology audits, KYC verification, AML transaction monitoring, and compliance reporting.
+- Earlier, at First Bank of Nigeria: technology audits, KYC verification, AML transaction monitoring, and compliance reporting.
 
 ## Featured Projects
 
@@ -25,6 +25,14 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - **EMMA Robotic Data Model**: logical and physical data model for robotic site operations, with ERD, UML, data dictionary, and PostgreSQL DDL.
 
 *Some repositories are private; walkthroughs are available on request.*
+
+## Research
+
+- **Calibration Before Complexity: Forecasting Compound-Hazard Exposure for U.S. Freight Systems from Public Multi-Source Data** (2026). *IRE Journals*, 10(4), 671–690. Peer-reviewed. [doi:10.64388/IREV10I4-1723665](https://doi.org/10.64388/IREV10I4-1723665)
+- **Distinguishing Reliance, Guidance Following, and Selection Accuracy in Human and Artificial Intelligence Demand Forecasting.** *Science, Technology and Innovation*, in press.
+- **Artificial Intelligence Adoption in European Food, Beverage and Tobacco Manufacturing: Patterns, Barriers, and the Limits of Sustainability Evidence.** *Journal of Sustainable Technology in Agriculture*, accepted.
+- **Mapping ERP Data to FSMA 204 Traceability Events** (2026). Technical note, Zenodo. [doi:10.5281/zenodo.25363946](https://doi.org/10.5281/zenodo.25363946)
+- **fda-sheet** (2026). Open-source software, Zenodo. [doi:10.5281/zenodo.25366590](https://doi.org/10.5281/zenodo.25366590)
 
 ## Technical Skills
 
@@ -43,7 +51,8 @@ Enterprise Information Systems, Enterprise Data Management, Digital Transformati
 
 - **M.S. Applied Information Technology** — Towson University, USA
 - **Graduate Certificate, Information Security & Assurance** — Towson University, USA
-- **M.Sc. Logistics Management** — Częstochowa University of Technology, Poland
+- **M.Sc. Logistics** — Częstochowa University of Technology, Poland
+- **B.Sc. Estate Management** — Joseph Ayo Babalola University, Nigeria
 
 ## Professional Memberships
 
