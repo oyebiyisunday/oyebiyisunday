@@ -43,21 +43,12 @@ I manage SAP material master data for manufacturing plants, integrate ERP, MES, 
 - **Business Analysis & IT Support:** Requirements & User Stories · UAT & Test Cases · Jira · Scrum & Kanban · Help Desk · Office 365 · Linux & Networking
 - **Software Development:** Python · TypeScript · C++17 · Qt · C# / .NET · React · Svelte · Vue · Next.js · FastAPI · REST APIs · gRPC · Docker · CI/CD
 
-## Professional and Technical Interests
-
-Enterprise Information Systems, Enterprise Data Management, Digital Transformation, Manufacturing and Quality Systems, Supply Chain Analytics, Food Safety and Traceability, Risk and Compliance, Information Security, Network Modelling, Predictive Analytics, Artificial Intelligence, and Decision Support.
-
 ## Education
 
 - **M.S. Applied Information Technology** — Towson University, USA
 - **Graduate Certificate, Information Security & Assurance** — Towson University, USA
 - **M.Sc. Logistics** — Częstochowa University of Technology, Poland
 - **B.Sc. Estate Management** — Joseph Ayo Babalola University, Nigeria
-
-## Professional Memberships
-
-- IEEE Computer Society
-- Council of Supply Chain Management Professionals (CSCMP)
 
 ## Connect
 
