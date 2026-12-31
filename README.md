@@ -25,7 +25,7 @@ I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain
 - **Enterprise Systems:** SAP MM, PP, SD · Master Data Management · ERP, MES & WMS Integration · EDI
 - **Data & AI:** SQL · PostgreSQL · Snowflake · Azure Databricks · PySpark · dbt · Data Modeling · Power BI · Tableau · Machine Learning · LLMs · RAG
 - **Software:** Python · TypeScript · C# / .NET · C++17 · React · Next.js · FastAPI · REST APIs · gRPC · Docker · CI/CD
-- **Governance & Compliance:** Data Quality & Lineage · Data Privacy (GDPR, CCPA/CPRA) · NIST AI RMF · IT Audit · KYC & AML · Requirements & UAT
+- **Governance & Compliance:** Data Quality & Lineage · Data Privacy (GDPR, CCPA/CPRA) · NIST AI RMF · Requirements & UAT
 
 ## Education
 
