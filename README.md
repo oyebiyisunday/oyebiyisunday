@@ -1,6 +1,6 @@
 # Sunday Michael Oyebiyi
 
-### Data & Systems Analyst | SAP & ERP Integration | Data & AI Governance | Information Systems Research
+### Data & Systems Analyst | SAP MM & Master Data | ERP, MES & WMS Integration | Data & AI Governance | Supply Chain & Manufacturing Systems
 
 I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain data into trusted, decision-ready information. I build data pipelines, AI applications, and full-stack software (SQL, Python, Snowflake, Databricks, TypeScript, C#), with data quality, lineage, access controls, and responsible AI built in.
 
@@ -21,14 +21,6 @@ I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain
 
 *Some repositories are private; walkthroughs are available on request.*
 
-## Research
-
-- **Calibration Before Complexity: Forecasting Compound-Hazard Exposure for U.S. Freight Systems from Public Multi-Source Data** (2026). *IRE Journals*, 10(4), 671–690. Peer-reviewed. [doi:10.64388/IREV10I4-1723665](https://doi.org/10.64388/IREV10I4-1723665)
-- **Distinguishing Reliance, Guidance Following, and Selection Accuracy in Human and Artificial Intelligence Demand Forecasting.** *Science, Technology and Innovation*, in press.
-- **Artificial Intelligence Adoption in European Food, Beverage and Tobacco Manufacturing: Patterns, Barriers, and the Limits of Sustainability Evidence.** *Journal of Sustainable Technology in Agriculture*, accepted.
-- **Mapping ERP Data to FSMA 204 Traceability Events** (2026). Technical note, Zenodo. [doi:10.5281/zenodo.25363946](https://doi.org/10.5281/zenodo.25363946)
-- **fda-sheet** (2026). Open-source software, Zenodo. [doi:10.5281/zenodo.25366590](https://doi.org/10.5281/zenodo.25366590)
-
 ## Technical Skills
 
 - **Enterprise Systems:** SAP MM, PP, SD · Master Data Management · ERP, MES & WMS Integration · EDI
@@ -42,6 +34,14 @@ I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain
 - **Graduate Certificate, Information Security & Assurance** — Towson University, USA
 - **M.Sc. Logistics** — Częstochowa University of Technology, Poland
 - **B.Sc.** — Joseph Ayo Babalola University, Nigeria
+
+## Research
+
+- **Calibration Before Complexity: Forecasting Compound-Hazard Exposure for U.S. Freight Systems from Public Multi-Source Data** (2026). *IRE Journals*, 10(4), 671–690. Peer-reviewed. [doi:10.64388/IREV10I4-1723665](https://doi.org/10.64388/IREV10I4-1723665)
+- **Distinguishing Reliance, Guidance Following, and Selection Accuracy in Human and Artificial Intelligence Demand Forecasting.** *Science, Technology and Innovation*, in press.
+- **Artificial Intelligence Adoption in European Food, Beverage and Tobacco Manufacturing: Patterns, Barriers, and the Limits of Sustainability Evidence.** *Journal of Sustainable Technology in Agriculture*, accepted.
+- **Mapping ERP Data to FSMA 204 Traceability Events** (2026). Technical note, Zenodo. [doi:10.5281/zenodo.25363946](https://doi.org/10.5281/zenodo.25363946)
+- **fda-sheet** (2026). Open-source software, Zenodo. [doi:10.5281/zenodo.25366590](https://doi.org/10.5281/zenodo.25366590)
 
 ## Connect
 
