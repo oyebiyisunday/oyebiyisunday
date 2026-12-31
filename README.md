@@ -13,7 +13,7 @@ I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain
 
 ## Featured Projects
 
-- **Ọlọ́jà AI Store App** (live): store and inventory app on DigitalOcean (FastAPI, Next.js, PostgreSQL with pgvector); an AI agent answers only from tool results, and 137 automated tests gate releases.
+- **Ọlọ́jà AI Marketplace** (live): connects shoppers with nearby stores, with carts, card payments (Paystack), rider delivery and package sending, on web, Android/iPhone and desktop apps (FastAPI, Next.js, 62-table PostgreSQL with pgvector). An AI agent answers only from tool results, and 255 automated tests gate releases.
 - **[Snowflake End-to-End AI Analytics](https://github.com/oyebiyisunday/snowflake-coco-retail-analytics)**: extension of Snowflake's hands-on lab (10.7M synthetic orders): Dynamic Tables, dbt, Streamlit, a Cortex AI agent with MCP, and row access policies, plus a production runbook used on real client data.
 - **CoreTrace**: food traceability platform for lot tracking, case and pallet aggregation, recall, and signed QR verification.
 - **Supply Chain RAG on Azure Databricks**: PostgreSQL and document ingestion into Delta tables, Vector Search with filtered SQL retrieval, and cited answers via FastAPI.
