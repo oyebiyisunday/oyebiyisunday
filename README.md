@@ -32,7 +32,7 @@ I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain
 - **M.S. Applied Information Technology** — Towson University, USA
 - **Graduate Certificate, Information Security & Assurance** — Towson University, USA
 - **M.Sc. Logistics Management** — Częstochowa University of Technology, Poland
-- **B.Sc.** — Joseph Ayo Babalola University, Nigeria
+
 
 ## Connect
 
