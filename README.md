@@ -1,6 +1,6 @@
 # Sunday Michael Oyebiyi
 
-### Data & Systems Analyst | SAP MM & Master Data | ERP, MES & WMS Integration | Data & AI Governance | Supply Chain & Manufacturing Systems
+### Data & Systems Analyst | SAP MM & Master Data | Business Systems Analysis | ERP & EDI Integration | Supply Chain & Manufacturing Systems
 
 I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain data into trusted, decision-ready information. I build data pipelines, AI applications, and full-stack software (SQL, Python, Snowflake, Databricks, TypeScript, C#), with data quality, lineage, access controls, and responsible AI built in.
 
