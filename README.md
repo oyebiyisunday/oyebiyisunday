@@ -9,7 +9,6 @@ I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain
 - Manage 8,000+ SAP material master records across multiple manufacturing plants.
 - Contributed to a 15% reduction in recurring planning exceptions through SQL and Power BI analysis.
 - Raised answer accuracy of client RAG systems from 91% to 99% through repeated evaluation rounds.
-- Earlier, at First Bank of Nigeria: technology audits, KYC verification, AML transaction monitoring, and compliance reporting.
 
 ## Featured Projects
 
