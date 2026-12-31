@@ -35,16 +35,7 @@ I connect SAP, ERP, MES, and WMS systems and turn manufacturing and supply-chain
 - **M.Sc. Logistics** — Częstochowa University of Technology, Poland
 - **B.Sc.** — Joseph Ayo Babalola University, Nigeria
 
-## Research
-
-- **Calibration Before Complexity: Forecasting Compound-Hazard Exposure for U.S. Freight Systems from Public Multi-Source Data** (2026). *IRE Journals*, 10(4), 671–690. Peer-reviewed. [doi:10.64388/IREV10I4-1723665](https://doi.org/10.64388/IREV10I4-1723665)
-- **Distinguishing Reliance, Guidance Following, and Selection Accuracy in Human and Artificial Intelligence Demand Forecasting.** *Science, Technology and Innovation*, in press.
-- **Artificial Intelligence Adoption in European Food, Beverage and Tobacco Manufacturing: Patterns, Barriers, and the Limits of Sustainability Evidence.** *Journal of Sustainable Technology in Agriculture*, accepted.
-- **Mapping ERP Data to FSMA 204 Traceability Events** (2026). Technical note, Zenodo. [doi:10.5281/zenodo.25363946](https://doi.org/10.5281/zenodo.25363946)
-- **fda-sheet** (2026). Open-source software, Zenodo. [doi:10.5281/zenodo.25366590](https://doi.org/10.5281/zenodo.25366590)
-
 ## Connect
 
 - Location: Roselle, New Jersey, United States
 - [LinkedIn](https://www.linkedin.com/in/sunday-oyebiyi)
-- [ORCID](https://orcid.org/0009-0000-1747-4710)
